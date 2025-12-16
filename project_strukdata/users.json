@@ -1,0 +1,96 @@
+{
+    "relaxaj06@gmail.com": {
+        "username": "Will",
+        "password": "$2b$12$Ix11ZlxmaO6BURj0qRn4hueMK191ShYUJQqxhQDx1vRXpJtgyPIXK",
+        "profile": {
+            "Nama": "Will",
+            "Email": "relaxaj06@gmail.com",
+            "Deskripsi": "Saya adalah legenda pokemon"
+        },
+        "saved_deck": [],
+        "saved_teams": {},
+        "search_history": []
+    },
+    "unknown@gmail.com": {
+        "username": "unknown",
+        "password": "$2b$12$Jajbn/fYmPGGqVn5It8p/u7aL291jKm46SZ3B3TOYRhw4UUyKOEYK",
+        "profile": {
+            "Nama": "unknown",
+            "Email": "unknown@gmail.com",
+            "Deskripsi": "pemula"
+        },
+        "saved_deck": [
+            "Charizard",
+            "Pikachu"
+        ],
+        "saved_teams": {
+            "OP": [
+                "Pikachu",
+                "Snorlax",
+                "Dragonite",
+                "Venusaur",
+                "Blastoise",
+                "Charizard"
+            ]
+        },
+        "search_history": [
+            "pikachu",
+            "charizard"
+        ]
+    },
+    "notfound@gmail.com": {
+        "username": "notfound",
+        "password": "$2b$12$bNcKhf.a8veNNjvHKPK8WeJe8lHr57nWgXRMOZhkbTVLPxrnvgNdK",
+        "profile": {
+            "Nama": "notfound",
+            "Email": "notfound@gmail.com",
+            "Deskripsi": ""
+        },
+        "saved_deck": [
+            "Ogerpon",
+            "Rotom-Wash",
+            "Whimsicott",
+            "Dragapult",
+            "Tyranitar"
+        ],
+        "saved_teams": {},
+        "search_history": [
+            "pikachu",
+            "Whimsicott",
+            "Dragapult",
+            "Tyranitar",
+            "Rotom-Wash",
+            "Ogerpon"
+        ]
+    },
+    "orang@gmail.com": {
+        "username": "orang",
+        "password": "$2b$12$q96Ncd0FqrnqanYJm.jhgerk8pnnLbua9pKHweZJQG.oUjqUBQtpa",
+        "profile": {
+            "Nama": "orang",
+            "Email": "orang@gmail.com",
+            "Deskripsi": ""
+        },
+        "saved_deck": [
+            "Wo-Chien",
+            "Exeggutor",
+            "Pikachu",
+            "Zebstrika",
+            "Crocalor",
+            "Drifblim"
+        ],
+        "saved_teams": {
+            "p": [
+                "Pikachu",
+                "Snorlax",
+                "Dragonite",
+                "Venusaur",
+                "Blastoise",
+                "Charizard"
+            ]
+        },
+        "search_history": [
+            "pikachu"
+        ]
+    }
+}
